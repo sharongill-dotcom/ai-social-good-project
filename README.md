@@ -1,3 +1,4 @@
+# Group 4: Michelle Fan, Noorin Moosavian Fathi, Oakkar Myo, Sharon Gill
 %pip install -q -U google-genai
 
 from google.colab import userdata
